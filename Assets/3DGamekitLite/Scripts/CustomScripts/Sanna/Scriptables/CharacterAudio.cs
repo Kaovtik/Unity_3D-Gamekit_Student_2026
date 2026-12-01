@@ -1,14 +1,14 @@
 using UnityEngine;
-using FMODUnity;
+using FMOD.Studio;
 using FMODUnity;
 
 [CreateAssetMenu(fileName = "CharacterAudio", menuName = "Scriptable Objects/CharacterAudio")]
 public class CharacterAudio : ScriptableObject
 {
     [Header("Foley sounds")]
-    [SerializeField] private EventReference footstepEvent;    
-    [SerializeField] private EventReference jumpEvent;    
-    [SerializeField] private EventReference landEvent;
+    public EventReference footstepEvent;    
+    public EventReference jumpEvent;    
+    public EventReference landEvent;
     
     [Header("Attack sounds")]
     public EventReference meleeAttack;

@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1549455690
+      Data2: 1336233123
+      Data3: -1342114124
+      Data4: 1586798042
+    Path: event:/SFX/Avatar/Footstep
   jumpEvent:
     Guid:
       Data1: 0
