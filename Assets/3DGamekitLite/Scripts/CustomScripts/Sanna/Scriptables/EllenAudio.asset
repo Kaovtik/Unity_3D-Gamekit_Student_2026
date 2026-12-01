@@ -21,18 +21,18 @@ MonoBehaviour:
     Path: event:/SFX/Avatar/Footstep
   jumpEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1386655937
+      Data2: 1186766838
+      Data3: 1042199207
+      Data4: -637102953
+    Path: event:/SFX/Avatar/Jump
   landEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1252248465
+      Data2: 1184496726
+      Data3: 795444883
+      Data4: 1328136116
+    Path: event:/SFX/Avatar/Land
   meleeAttack:
     Guid:
       Data1: -2049975350

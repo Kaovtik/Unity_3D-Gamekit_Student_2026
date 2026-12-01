@@ -420,6 +420,7 @@ namespace Gamekit3D
             {
                 Debug.Log("Play land sound?");
                 //Play land sound
+                //ellenAudio.PlaySoundAtPosition
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
@@ -538,6 +539,21 @@ namespace Gamekit3D
         {
             meleeWeapon.EndAttack();
             m_InAttack = false;
+        }
+        
+        // This is called by an animation event when Ellen takes a step
+        public void FootstepAudioPlay()
+        {
+            RaycastHit hit;
+            if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))
+            {
+                ellenAudio.FootstepAudioPlay(hit.collider.tag, footstepSource);
+                //Debug.Log("Footstep play on: " + hit.collider.tag);
+            }
+            else
+            {
+                Debug.Log("Nothing was hit");
+            }
         }
 
         // This is called by Checkpoints to make sure Ellen respawns correctly.
