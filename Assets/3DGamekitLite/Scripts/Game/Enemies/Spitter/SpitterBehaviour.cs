@@ -123,6 +123,8 @@ namespace Gamekit3D
         public void Shoot()
         {
             rangeWeapon.Attack(m_RememberedTargetPosition);
+            
+            Debug.Log("Spitter shot");
         }
 
         public void TriggerAttack()
@@ -150,7 +152,7 @@ namespace Gamekit3D
 
         public void Spotted()
         {
-            
+            Debug.Log("Spotted by Spitter");
         }
 
         public void CheckNeedFleeing()

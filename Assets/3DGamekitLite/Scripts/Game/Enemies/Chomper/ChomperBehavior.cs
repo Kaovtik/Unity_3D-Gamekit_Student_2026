@@ -77,7 +77,7 @@ namespace Gamekit3D
 
         public void Spotted()
         {
-
+            Debug.Log("Spotted by Chomper");
         }
 
         protected void OnDisable()
@@ -201,11 +201,15 @@ namespace Gamekit3D
         public void AttackBegin()
         {
             meleeWeapon.BeginAttack(false);
+            
+            Debug.Log("Chomper growl");
         }
 
         public void AttackEnd()
         {
             meleeWeapon.EndAttack();
+            
+            Debug.Log("Chomper bite");
         }
 
         public void OnReceiveMessage(Message.MessageType type, object sender, object msg)

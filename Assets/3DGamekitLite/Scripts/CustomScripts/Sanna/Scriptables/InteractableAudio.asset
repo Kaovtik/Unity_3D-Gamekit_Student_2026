@@ -28,11 +28,11 @@ MonoBehaviour:
     Path: event:/SFX/Object/Destructable_box
   doorSwitchEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 2067803742
+      Data2: 1306811692
+      Data3: -1781897083
+      Data4: 1881122315
+    Path: event:/SFX/Object/Door_Switch
   doorEvent:
     Guid:
       Data1: 1161585457

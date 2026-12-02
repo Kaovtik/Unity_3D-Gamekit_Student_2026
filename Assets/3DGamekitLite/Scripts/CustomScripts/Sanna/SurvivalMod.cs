@@ -32,7 +32,7 @@ public class SurvivalMod : MonoBehaviour
        
         if (thirstLevel <= 50f && !thirsty)
         {
-            Debug.Log(message:"Getting thirsty...");
+            //Debug.Log(message:"Getting thirsty...");
             thirsty = true;
         }
         else if (thirsty && thirstLevel >= 50f)
@@ -42,7 +42,7 @@ public class SurvivalMod : MonoBehaviour
         
         if (thirstLevel <= 25f && !parched)
         {
-            Debug.Log(message:"Need water!");
+            //Debug.Log(message:"Need water!");
             parched = true;
         }
         else if (parched && thirstLevel >= 25f)
@@ -81,18 +81,18 @@ public class SurvivalMod : MonoBehaviour
             stopCamera = false
         };
         playerObject.GetComponent<Damageable>().ApplyDamage(msg);
-        Debug.Log(message: "Damage by thirst!");
+        //Debug.Log(message: "Damage by thirst!");
     }
     
     public void AddWater()
     {
-        Debug.Log("Added random water!");
+        //Debug.Log("Added random water!");
         waterBottles += Random.Range(0, 6);
     }
     
     public void ResetThirst()
     {
-        Debug.Log("Thirst Reset");
+        //Debug.Log("Thirst Reset");
         thirstLevel = 100f;
         waterBottles = 0;
         timer = 10f;

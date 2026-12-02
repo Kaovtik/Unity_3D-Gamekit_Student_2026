@@ -35,8 +35,8 @@ public class InteractableAudio : ScriptableObject
         eventInstance.release();
     }
 
-    public void DoorSwitchPlay()
+    public void DoorSwitchPlay(Transform objectTransform)
     {
-        RuntimeManager.PlayOneShot(doorSwitchEvent);
+        RuntimeManager.PlayOneShot(doorSwitchEvent, objectTransform.position);
     }
 }
