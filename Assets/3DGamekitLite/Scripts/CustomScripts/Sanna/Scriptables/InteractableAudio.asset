@@ -12,35 +12,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 87774da72428d034ca9344303d1c8451, type: 3}
   m_Name: InteractableAudio
   m_EditorClassIdentifier: Assembly-CSharp::InteractableAudio
-  pickupHealthAudio:
+  pickupHealthEvent:
     Guid:
       Data1: 912653067
       Data2: 1224899984
       Data3: -1026390860
       Data4: -1065183812
     Path: event:/SFX/Object/Pickup_Health
-  boxDestroyAudio:
+  boxDestroyEvent:
     Guid:
       Data1: 627397500
       Data2: 1257394566
       Data3: -1922311788
       Data4: 1195379931
     Path: event:/SFX/Object/Destructable_box
-  switchAudio:
+  doorSwitchEvent:
     Guid:
       Data1: 0
       Data2: 0
       Data3: 0
       Data4: 0
     Path: 
-  doorAudio:
+  doorEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  pressurePlateAudio:
+      Data1: 1161585457
+      Data2: 1329016189
+      Data3: 949434800
+      Data4: -1132397321
+    Path: event:/SFX/Object/Door_Open
+  pressurePlateEvent:
     Guid:
       Data1: 0
       Data2: 0

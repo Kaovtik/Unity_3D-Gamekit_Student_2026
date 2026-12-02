@@ -418,14 +418,25 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-                Debug.Log("Play land sound?");
+                RaycastHit hit;
+                if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))
+                {
+                    ellenAudio.LandAudioPlay(hit.collider.tag, footstepSource);
+                    //Debug.Log("Land play on: " + hit.collider.tag);
+                }
+                else
+                {
+                    Debug.Log("Nothing was hit");
+                }
+                //Debug.Log("Play land sound?");
                 //Play land sound
-                //ellenAudio.PlaySoundAtPosition
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
             {
-                Debug.Log("Play jump sound?");
+                ellenAudio.JumpAudioPlay(footstepSource);
+                
+                //Debug.Log("Play jump sound?");
                 //Play jump sound
             }
 
@@ -542,7 +553,7 @@ namespace Gamekit3D
         }
         
         // This is called by an animation event when Ellen takes a step
-        public void FootstepAudioPlay()
+        public void FootstepPlay()
         {
             RaycastHit hit;
             if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))

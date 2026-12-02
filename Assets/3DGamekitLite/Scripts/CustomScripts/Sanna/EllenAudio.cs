@@ -59,13 +59,29 @@ public class EllenAudio : MonoBehaviour
         eventInstance.clearHandle();
     }
     
-    public void JumpAudioPlay()
+    public void JumpAudioPlay(GameObject jumpObj)
     {
+        EventInstance  eventInstance = RuntimeManager.CreateInstance(ellenAudioData.jumpEvent);
         
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, jumpObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
     }
     
-    public void LandAudioPlay()
+    public void LandAudioPlay(string tag,  GameObject landObj)
     {
+        EventInstance  eventInstance = RuntimeManager.CreateInstance(ellenAudioData.landEvent);
         
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, landObj);
+        
+        eventInstance.setParameterByNameWithLabel("SurfaceType", tag);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
     }
 }

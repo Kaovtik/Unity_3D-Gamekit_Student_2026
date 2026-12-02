@@ -82,9 +82,10 @@ MonoBehaviour:
   OnStartCommand: {fileID: 0}
   OnStopCommand: {fileID: 0}
   previewPosition: 0
+  interactableAudio: {fileID: 11400000, guid: f7ae841c26f1958459c92f22294a3869, type: 2}
   rigidbody: {fileID: 54882729709683910}
   start: {x: 0, y: 0, z: 0}
-  end: {x: 0, y: -3.5, z: 0}
+  end: {x: 0, y: -3.1, z: 0}
 --- !u!114 &114558644934599530
 MonoBehaviour:
   m_ObjectHideFlags: 0

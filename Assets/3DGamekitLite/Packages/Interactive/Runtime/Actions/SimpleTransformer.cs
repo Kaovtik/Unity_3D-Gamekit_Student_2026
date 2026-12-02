@@ -1,4 +1,7 @@
+using System;
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 namespace Gamekit3D.GameCommands
 {
@@ -27,7 +30,9 @@ namespace Gamekit3D.GameCommands
         float direction = 1f;
 
         protected Platform m_Platform;
-        
+
+        private EventInstance eventInstance;
+        public InteractableAudio interactableAudio;
 
         protected override void Awake()
         {
@@ -40,6 +45,9 @@ namespace Gamekit3D.GameCommands
         {
             activate = true;
             if (OnStartCommand != null) OnStartCommand.Send();
+            
+            eventInstance = interactableAudio.DoorOpen(eventInstance, gameObject);
+            //Debug.Log("Door open?");
         }
 
         public void FixedUpdate()
@@ -86,6 +94,9 @@ namespace Gamekit3D.GameCommands
                 enabled = false;
                 if (OnStopCommand != null) OnStopCommand.Send();
                 direction *= -1;
+                
+                interactableAudio.DoorClose(eventInstance);
+                //Debug.Log("Door close?");
             }
         }
     }
