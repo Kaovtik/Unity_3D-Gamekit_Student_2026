@@ -33,10 +33,45 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  gruntEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  walkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  runEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   meleeAttack:
     Guid:
-      Data1: -2049975350
-      Data2: 1278995081
-      Data3: -989230159
-      Data4: 1190299522
-    Path: event:/SFX/Avatar/Melee_Attack
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  meleeGrowl:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 

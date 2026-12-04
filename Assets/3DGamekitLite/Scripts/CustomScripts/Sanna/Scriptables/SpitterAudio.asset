@@ -33,6 +33,27 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  gruntEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  walkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  runEvent:
+    Guid:
+      Data1: -2034576701
+      Data2: 1217065636
+      Data3: -1008989293
+      Data4: -283386224
+    Path: event:/SFX/Enemies/Shared_Running
   meleeAttack:
     Guid:
       Data1: 0
@@ -40,3 +61,17 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  meleeGrowl:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedAttack:
+    Guid:
+      Data1: 747722355
+      Data2: 1154139019
+      Data3: 1545296554
+      Data4: -1800424647
+    Path: event:/SFX/Enemies/Spitter

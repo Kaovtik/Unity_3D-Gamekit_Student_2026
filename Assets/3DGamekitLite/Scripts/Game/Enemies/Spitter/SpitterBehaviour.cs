@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using Gamekit3D.Message;
 using UnityEditor;
 using UnityEngine;
@@ -41,6 +42,8 @@ namespace Gamekit3D
         protected bool m_Fleeing = false;
 
         protected Vector3 m_RememberedTargetPosition;
+
+        public SpitterAudio spitterAudio;
 
         protected void OnEnable()
         {
@@ -124,7 +127,8 @@ namespace Gamekit3D
         {
             rangeWeapon.Attack(m_RememberedTargetPosition);
             
-            Debug.Log("Spitter shot");
+            spitterAudio.RangedAttackPlay(attackSource);
+            //Debug.Log("Spitter shot");
         }
 
         public void TriggerAttack()
@@ -142,7 +146,8 @@ namespace Gamekit3D
 
         void PlayStep(int frontFoot)
         {
-
+            spitterAudio.RunPlay(frontStepSource);
+            //Debug.Log("Running?");
         }
 
         public void Grunt ()

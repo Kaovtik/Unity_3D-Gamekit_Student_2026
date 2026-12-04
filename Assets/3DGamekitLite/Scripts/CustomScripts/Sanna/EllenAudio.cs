@@ -61,7 +61,7 @@ public class EllenAudio : MonoBehaviour
     
     public void JumpAudioPlay(GameObject jumpObj)
     {
-        EventInstance  eventInstance = RuntimeManager.CreateInstance(ellenAudioData.jumpEvent);
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.jumpEvent);
         
         RuntimeManager.AttachInstanceToGameObject(eventInstance, jumpObj);
         
@@ -73,7 +73,7 @@ public class EllenAudio : MonoBehaviour
     
     public void LandAudioPlay(string tag,  GameObject landObj)
     {
-        EventInstance  eventInstance = RuntimeManager.CreateInstance(ellenAudioData.landEvent);
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.landEvent);
         
         RuntimeManager.AttachInstanceToGameObject(eventInstance, landObj);
         

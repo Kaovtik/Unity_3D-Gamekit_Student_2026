@@ -1986,6 +1986,7 @@ GameObject:
   - component: {fileID: 65583866204139870}
   - component: {fileID: 114262391854553980}
   - component: {fileID: 54840076793666620}
+  - component: {fileID: 3923796460022415085}
   m_Layer: 23
   m_Name: Spitter
   m_TagString: Untagged
@@ -2061,6 +2062,7 @@ MonoBehaviour:
   frontStepSource: {fileID: 1464353425581764}
   backStepSource: {fileID: 1532135836453988}
   hitSource: {fileID: 1890070172687782}
+  spitterAudio: {fileID: 3923796460022415085}
 --- !u!114 &114437624635966428
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2204,6 +2206,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &3923796460022415085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1500461124768838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dd15d512433eb542b56b011da14e7c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpitterAudio
+  spitterAudioData: {fileID: 11400000, guid: 5a97b43b8fb3fdb4a90aadcd04bb02f0, type: 2}
 --- !u!1 &1528829956455804
 GameObject:
   m_ObjectHideFlags: 0
