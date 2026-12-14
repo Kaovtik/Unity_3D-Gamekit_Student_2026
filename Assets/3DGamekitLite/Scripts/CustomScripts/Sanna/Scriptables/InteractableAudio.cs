@@ -16,6 +16,7 @@ public class InteractableAudio : ScriptableObject
         RuntimeManager.PlayOneShot(pickupHealthEvent);
     }
     
+    //Method that plays a 3D FMOD event
     public void BoxDestroyPlay(Transform objectTransform)
     {
         RuntimeManager.PlayOneShot(boxDestroyEvent, objectTransform.position);
