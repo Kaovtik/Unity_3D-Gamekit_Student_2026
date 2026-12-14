@@ -14,7 +14,7 @@ public class AmbianceManager : MonoBehaviour
 
     //[SerializeField]private AmbianceType currentAmbiance = AmbianceType.None;
     [SerializeField]private StudioEventEmitter weatherEmitter, jungleEmitter, caveEmitter;
-    [SerializeField]private StudioEventEmitter currentEmitter;
+    private StudioEventEmitter currentEmitter;
     
     private GameObject playerObject;
     
@@ -69,5 +69,10 @@ public class AmbianceManager : MonoBehaviour
     {
         GetEmitter(ambType);
         currentEmitter.Play();
+    }
+
+    public void StopAmbiance()
+    {
+        currentEmitter.Stop();
     }
 }

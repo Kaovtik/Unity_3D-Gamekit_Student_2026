@@ -5,7 +5,7 @@ using FMODUnity;
 public class AmbianceTrigger : MonoBehaviour
 {
     [SerializeField]private AmbianceType enterAmbiance;
-    //[SerializeField]private AmbianceType exitAmbiance;
+    [SerializeField]private AmbianceType exitAmbiance;
 
     private AmbianceManager ambManager;
     
@@ -29,12 +29,11 @@ public class AmbianceTrigger : MonoBehaviour
         }
     }
 
-    /*private void OnTriggerExit(Collider other)
+    private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            ambManager.PlayAmbiance(exitAmbiance);
+            ambManager.StopAmbiance();
         }
     }
-    */
 }
