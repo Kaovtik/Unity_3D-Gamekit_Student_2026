@@ -16,10 +16,12 @@ namespace Gamekit3D
             if (pc != null)
             {
                 pc.Die(new Damageable.DamageMessage());
+                //Run debug log
             }
             if (audioObject != null)
             {
                 audioObject.transform.position = other.transform.position;
+                //Run debug log
             }
             
             //Checks if the GameObject is an enemy and kills it!

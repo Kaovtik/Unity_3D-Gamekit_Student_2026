@@ -56,6 +56,8 @@ namespace Gamekit3D
         public GameObject footstepSource;
         public GameObject throwSource;
         public GameObject punchSource;
+        
+        public GunnerAudio gunnerAudio;
 
         protected PlayerController m_Target;
         //used to store the position of the target when the Grenadier decide to shoot, so if the player
@@ -115,12 +117,15 @@ namespace Gamekit3D
         {
             m_EnemyController.animator.SetBool(hashInPursuitParam, false);
         }
-
+        
+        //Method is used in animation event
         public void StartAttack()
         {
+            gunnerAudio.MeleeAttackPlay(punchSource);
             fistWeapon.BeginAttack(true);
         }
-
+        
+        //Method is used in animation event
         public void EndAttack()
         {
             fistWeapon.EndAttack();

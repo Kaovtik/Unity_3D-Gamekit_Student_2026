@@ -19,4 +19,5 @@ public class CharacterAudio : ScriptableObject
     public EventReference meleeAttack;
     public EventReference meleeGrowl;
     public EventReference rangedAttack;
+    public EventReference lightningAttack;
 }

@@ -123,6 +123,7 @@ namespace Gamekit3D
             Death(msg);
         }
         
+        //Used in animation event
         public void Shoot()
         {
             rangeWeapon.Attack(m_RememberedTargetPosition);
@@ -144,6 +145,7 @@ namespace Gamekit3D
             m_RememberedTargetPosition = m_Target.transform.position;
         }
 
+        //Used in animation event
         void PlayStep(int frontFoot)
         {
             spitterAudio.RunPlay(frontStepSource);

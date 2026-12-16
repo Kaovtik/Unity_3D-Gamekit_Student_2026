@@ -2835,6 +2835,7 @@ GameObject:
   - component: {fileID: 65771025306039616}
   - component: {fileID: 114643127116660914}
   - component: {fileID: 195733995024529676}
+  - component: {fileID: 2957824097951390011}
   m_Layer: 23
   m_Name: Chomper
   m_TagString: Untagged
@@ -2908,8 +2909,9 @@ MonoBehaviour:
   timeToStopPursuit: 3
   attackSource: {fileID: 1170258839992972}
   hitSource: {fileID: 1286976262386736}
-  frontStepSource: {fileID: 0}
-  backStepSource: {fileID: 0}
+  frontStepSource: {fileID: 1012471776981518}
+  backStepSource: {fileID: 1314737234912816}
+  chomperAudio: {fileID: 2957824097951390011}
 --- !u!114 &114700785457422906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3026,6 +3028,19 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &2957824097951390011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722084123150156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c0a22204ea4a64f94f9a50739760fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChomperAudio
+  chomperAudioData: {fileID: 11400000, guid: 6cef22e5f3311fc468fd7b0c9acd9c07, type: 2}
 --- !u!1 &1737964142438470
 GameObject:
   m_ObjectHideFlags: 0

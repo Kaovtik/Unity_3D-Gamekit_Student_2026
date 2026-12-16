@@ -33,7 +33,49 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  gruntEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  walkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  runEvent:
+    Guid:
+      Data1: -2034576701
+      Data2: 1217065636
+      Data3: -1008989293
+      Data4: -283386224
+    Path: event:/SFX/Enemies/Shared_Running
   meleeAttack:
+    Guid:
+      Data1: 2003253182
+      Data2: 1269571586
+      Data3: 1309763247
+      Data4: 507135616
+    Path: event:/SFX/Enemies/Chomper_Bite
+  meleeGrowl:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  lightningAttack:
     Guid:
       Data1: 0
       Data2: 0

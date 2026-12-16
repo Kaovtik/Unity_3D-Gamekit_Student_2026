@@ -44,6 +44,8 @@ namespace Gamekit3D
         protected PlayerController m_Target = null;
         protected EnemyController m_Controller;
         protected TargetDistributor.TargetFollower m_FollowerInstance = null;
+        
+        public ChomperAudio chomperAudio;
 
         protected void OnEnable()
         {
@@ -64,15 +66,23 @@ namespace Gamekit3D
         /// <param name="frontFoot">Has a value of 1 when it's a front foot stepping and 0 when it's a back foot.</param>
         void PlayStep(int frontFoot)
         {
-
+            chomperAudio.RunPlay(frontStepSource);
+            //Debug.Log("Play run sound");
         }
 
         /// <summary>
         /// Called by animation events.
         /// </summary>
-        public void Grunt ()
+        public void Grunt()
         {
 
+        }
+
+        //Used in animation event
+        public void Growl()
+        {
+            chomperAudio.MeleeGrowlPlay(attackSource);
+            //Debug.Log("Growl?");
         }
 
         public void Spotted()
@@ -202,14 +212,14 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(false);
             
-            Debug.Log("Chomper growl");
+            chomperAudio.MeleeAttackPlay(attackSource);
+            
+            //Debug.Log("Chomper bite");
         }
 
         public void AttackEnd()
         {
             meleeWeapon.EndAttack();
-            
-            Debug.Log("Chomper bite");
         }
 
         public void OnReceiveMessage(Message.MessageType type, object sender, object msg)
