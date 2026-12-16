@@ -418,6 +418,7 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
+                //Play land sound
                 RaycastHit hit;
                 if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))
                 {
@@ -428,16 +429,12 @@ namespace Gamekit3D
                 {
                     Debug.Log("Nothing was hit");
                 }
-                //Debug.Log("Play land sound?");
-                //Play land sound
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
             {
-                ellenAudio.JumpAudioPlay(footstepSource);
-                
-                //Debug.Log("Play jump sound?");
                 //Play jump sound
+                ellenAudio.JumpAudioPlay(footstepSource);
             }
 
             if (m_CurrentStateInfo.shortNameHash == m_HashHurt && m_PreviousCurrentStateInfo.shortNameHash != m_HashHurt)

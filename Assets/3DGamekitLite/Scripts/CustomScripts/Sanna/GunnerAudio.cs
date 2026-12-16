@@ -9,6 +9,7 @@ public class GunnerAudio : MonoBehaviour
     private EventInstance walkInstance;
     private EventInstance meleeAttackInstance;
     private EventInstance rangedAttackInstance;
+    private EventInstance rangedExplosionInstance;
     private EventInstance lightningAttackInstance;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -47,13 +48,39 @@ public class GunnerAudio : MonoBehaviour
         eventInstance.clearHandle();
     }
     
-    public void RangedAttackPlay(GameObject grenadeObj)
+    public void RangedAttackPlay(GameObject headObj)
     {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(gunnerAudioData.rangedAttack);
         
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, headObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
+    }
+
+    public void RangedExplosionPlay(GameObject grenadeObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(gunnerAudioData.rangedExplosion);
+        
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, grenadeObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
     }
     
     public void LightningAttackPlay(GameObject shieldObj)
     {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(gunnerAudioData.lightningAttack);
         
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, shieldObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
     }
 }

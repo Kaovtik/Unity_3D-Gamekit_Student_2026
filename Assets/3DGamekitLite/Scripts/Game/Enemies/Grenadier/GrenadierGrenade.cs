@@ -34,6 +34,8 @@ namespace Gamekit3D
         int m_EnvironmentLayer = -1;
         
         protected static Collider[] m_ExplosionHitCache = new Collider[32];
+        
+        public GunnerAudio gunnerAudio;
 
         private void Awake()
         {
@@ -132,6 +134,10 @@ namespace Gamekit3D
             m_VFXInstance.time = 0.0f;
             m_VFXInstance.gameObject.SetActive(true);
             m_VFXInstance.Play(true);
+            
+            //Play grenade explosion audio
+            gunnerAudio.RangedExplosionPlay(explosionObject);
+            Debug.Log("Grenade Explosion?");
         }
 
         protected virtual void OnCollisionEnter(Collision other)

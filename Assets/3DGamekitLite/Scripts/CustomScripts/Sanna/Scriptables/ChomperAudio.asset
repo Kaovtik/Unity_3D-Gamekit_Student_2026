@@ -63,11 +63,11 @@ MonoBehaviour:
     Path: event:/SFX/Enemies/Chomper_Bite
   meleeGrowl:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -509584697
+      Data2: 1325507301
+      Data3: 149824690
+      Data4: -906117832
+    Path: event:/SFX/Enemies/Shared_Growl
   rangedAttack:
     Guid:
       Data1: 0

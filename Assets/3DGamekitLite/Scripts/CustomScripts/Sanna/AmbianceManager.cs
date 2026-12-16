@@ -35,15 +35,14 @@ public class AmbianceManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //Finds the player object with reference to its tag
-        playerObject = GameObject.FindWithTag("Player");
+        
     }
 
     // Update is called once per frame
     void Update()
     {
         //Updates the ambiance manager position in relation to the player objects position
-        transform.position =  playerObject.transform.position;
+        transform.position = GameObject.FindWithTag("Player").transform.position;
     }
 
     public void GetEmitter(AmbianceType ambianceType)

@@ -42,11 +42,11 @@ MonoBehaviour:
     Path: 
   walkEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1383466350
+      Data2: 1258796493
+      Data3: 1543583899
+      Data4: 134010892
+    Path: event:/SFX/Enemies/Gunner/Walk
   runEvent:
     Guid:
       Data1: 0
@@ -56,11 +56,11 @@ MonoBehaviour:
     Path: 
   meleeAttack:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 374080747
+      Data2: 1213935296
+      Data3: -1939511378
+      Data4: -1127967097
+    Path: event:/SFX/Enemies/Gunner/Punch_Attack
   meleeGrowl:
     Guid:
       Data1: 0
@@ -70,8 +70,22 @@ MonoBehaviour:
     Path: 
   rangedAttack:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1957259519
+      Data2: 1205273314
+      Data3: -822550385
+      Data4: -935492316
+    Path: event:/SFX/Enemies/Gunner/Grenade_Attack
+  rangedExplosion:
+    Guid:
+      Data1: -1453602113
+      Data2: 1170255072
+      Data3: -2024959079
+      Data4: 652909206
+    Path: event:/SFX/Enemies/Gunner/Grenade_Expl
+  lightningAttack:
+    Guid:
+      Data1: 186535391
+      Data2: 1250556796
+      Data3: 1683827636
+      Data4: 1771403496
+    Path: event:/SFX/Enemies/Gunner/Lightning_Attack

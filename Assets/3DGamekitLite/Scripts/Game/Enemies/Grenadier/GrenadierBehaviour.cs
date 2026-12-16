@@ -123,6 +123,8 @@ namespace Gamekit3D
         {
             gunnerAudio.MeleeAttackPlay(punchSource);
             fistWeapon.BeginAttack(true);
+            
+            //Debug.Log("Gunner punch?");
         }
         
         //Method is used in animation event
@@ -140,6 +142,8 @@ namespace Gamekit3D
         public void Die()
         {
             m_EnemyController.animator.SetTrigger(hashDeathParam);
+            
+            Debug.Log("Gunner death?");
         }
 
         public void ActivateShield()
@@ -147,6 +151,11 @@ namespace Gamekit3D
             shield.SetActive(true);
             m_ShieldActivationTime = 3.0f;
             m_Damageable.SetColliderState(false);
+            
+            //Play lightning attack audio
+            gunnerAudio.LightningAttackPlay(throwSource);
+            
+            //Debug.Log("Gunner shield?");
         }
 
         public void DeactivateShield()
@@ -165,9 +174,12 @@ namespace Gamekit3D
             m_GrenadeTarget = m_Target.transform.position;
         }
 
+        //Used in animation event
         public void PlayStep()
         {
-
+            gunnerAudio.WalkPlay(footstepSource);
+            
+            //Debug.Log("Gunner step");
         }
 
         public void Shoot()
@@ -179,6 +191,11 @@ namespace Gamekit3D
             Vector3 target = transform.position + (toTarget - toTarget * 0.3f);
 
             grenadeLauncher.Attack(target);
+            
+            //Play ranged attack audio
+            gunnerAudio.RangedAttackPlay(throwSource);
+            
+            //Debug.Log("Gunner grenade shot");
         }
 
         public OrientationState OrientTowardTarget()
