@@ -10,6 +10,8 @@ public class EllenAudio : MonoBehaviour
     private EventInstance meleeInstance;
     private EventInstance jumpInstance;
     private EventInstance landInstance;
+    private EventInstance damageEvent;
+    private EventInstance deathEvent;
     
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -42,7 +44,7 @@ public class EllenAudio : MonoBehaviour
         meleeInstance.release();
         meleeInstance.clearHandle();
         
-        Debug.Log("Combo is:" + comboValue);
+        //Debug.Log("Combo is:" + comboValue);
     }
 
     public void FootstepAudioPlay(string tag, GameObject footObj)
@@ -78,6 +80,30 @@ public class EllenAudio : MonoBehaviour
         RuntimeManager.AttachInstanceToGameObject(eventInstance, landObj);
         
         eventInstance.setParameterByNameWithLabel("SurfaceType", tag);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
+    }
+
+    public void DamageAudioPlay(GameObject damageObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.damageEvent);
+        
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, damageObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
+    }
+
+    public void DeathAudioPlay(GameObject deathObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.deathEvent);
+        
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, deathObj);
         
         eventInstance.start();
         

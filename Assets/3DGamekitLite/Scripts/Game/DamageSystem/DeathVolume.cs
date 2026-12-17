@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Serialization;
+using FMOD.Studio;
+using FMODUnity;
 
 namespace Gamekit3D
 {
@@ -9,6 +11,7 @@ namespace Gamekit3D
     public class DeathVolume : MonoBehaviour
     {
         public GameObject audioObject;
+        [SerializeField] private EventReference AcidSplashEvent, WaterSplashEvent;
 
         void OnTriggerEnter(Collider other)
         {
@@ -22,6 +25,18 @@ namespace Gamekit3D
             {
                 audioObject.transform.position = other.transform.position;
                 //Run debug log
+                if (gameObject.CompareTag("Water"))
+                {
+                    RuntimeManager.PlayOneShot(WaterSplashEvent, other.transform.position);
+                    //Debug.Log("Water splash?");
+                }
+                else if (gameObject.CompareTag("Acid"))
+                {
+                    RuntimeManager.PlayOneShot(AcidSplashEvent, other.transform.position);
+                    //Debug.Log("Acid splash?");
+                }
+                
+                //Debug.Log("Acid splash?");
             }
             
             //Checks if the GameObject is an enemy and kills it!

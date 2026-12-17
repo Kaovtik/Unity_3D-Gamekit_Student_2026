@@ -73,7 +73,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 500, y: 1, z: 500}
   m_Center: {x: 0, y: -2, z: 0}
@@ -90,6 +90,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioObject: {fileID: 1310987800682240}
+  AcidSplashEvent:
+    Guid:
+      Data1: 749483023
+      Data2: 1167636039
+      Data3: -1250267727
+      Data4: -565160191
+    Path: event:/Environment/Acid/AMB_Acid_Splash
+  WaterSplashEvent:
+    Guid:
+      Data1: -1878059626
+      Data2: 1310289237
+      Data3: 1658889661
+      Data4: -306220392
+    Path: event:/Environment/Ambiance/AMB_Water_Splash
 --- !u!1 &1310987800682240
 GameObject:
   m_ObjectHideFlags: 0

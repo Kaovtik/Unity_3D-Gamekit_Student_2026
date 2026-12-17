@@ -64,6 +64,8 @@ namespace Gamekit3D
                     break;
                 case Message.MessageType.DAMAGED:
                     ApplyDamage((Damageable.DamageMessage)msg);
+                    spitterAudio.DamagePlay(hitSource);
+                    //Debug.Log("Spitter hit?");
                     break;
                 default:
                     break;
@@ -82,8 +84,10 @@ namespace Gamekit3D
             controller.animator.SetTrigger(hashHit);
             controller.animator.SetTrigger(hashThrown);
 
-            //We unparent the deathAudio source, as it would destroy it with the gameobject when it get replaced by the ragdol otherwise
+            //We unparent the deathAudio source, as it would destroy it with the gameObject when it gets replaced by the ragdoll otherwise
             //deathAudio.transform.SetParent(null, true);
+            spitterAudio.DeathPlay(attackSource);
+            //Debug.Log("Spitter dies?");
         }
 
         public void ApplyDamage(Damageable.DamageMessage msg)
@@ -159,7 +163,8 @@ namespace Gamekit3D
 
         public void Spotted()
         {
-            Debug.Log("Spotted by Spitter");
+            spitterAudio.SpottedPlay(attackSource);
+            //Debug.Log("Spotted by Spitter");
         }
 
         public void CheckNeedFleeing()

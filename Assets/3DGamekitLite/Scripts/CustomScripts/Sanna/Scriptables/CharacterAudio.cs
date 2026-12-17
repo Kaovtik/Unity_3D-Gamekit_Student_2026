@@ -9,11 +9,13 @@ public class CharacterAudio : ScriptableObject
     public EventReference footstepEvent;    
     public EventReference jumpEvent;    
     public EventReference landEvent;
-    public EventReference gruntEvent;
+    public EventReference damageEvent;
+    public EventReference deathEvent;
     
     [Header("Enemies foley sounds")]
     public EventReference walkEvent;
     public EventReference runEvent;
+    public EventReference spottedEvent;
     
     [Header("Attack sounds")]
     public EventReference meleeAttack;

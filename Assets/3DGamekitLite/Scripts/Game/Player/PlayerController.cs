@@ -669,7 +669,8 @@ namespace Gamekit3D
             CameraShake.Shake(CameraShake.k_PlayerHitShakeAmount, CameraShake.k_PlayerHitShakeTime);
 
             // Play an audio clip of being hurt.
-            Debug.Log("Ellen hurt");
+            ellenAudio.DamageAudioPlay(voiceSource);
+            //Debug.Log("Ellen hurt");
         }
 
         // Called by OnReceiveMessage and by DeathVolumes in the scene.
@@ -681,7 +682,9 @@ namespace Gamekit3D
             m_Respawning = true;
             m_Damageable.isInvulnerable = true;
 
-            Debug.Log("Ellen died");
+            //Play an audio clip of dying
+            ellenAudio.DeathAudioPlay(voiceSource);
+            //Debug.Log("Ellen died");
         }
     }
 }

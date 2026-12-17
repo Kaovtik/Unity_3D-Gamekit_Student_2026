@@ -136,8 +136,12 @@ namespace Gamekit3D
             m_VFXInstance.Play(true);
             
             //Play grenade explosion audio
-            gunnerAudio.RangedExplosionPlay(explosionObject);
-            Debug.Log("Grenade Explosion?");
+            if (gunnerAudio != null)
+            {
+                gunnerAudio.RangedExplosionPlay(gameObject);
+                Debug.Log("Grenade Explosion?");
+            }
+            
         }
 
         protected virtual void OnCollisionEnter(Collision other)

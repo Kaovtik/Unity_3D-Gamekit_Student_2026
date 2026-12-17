@@ -87,7 +87,8 @@ namespace Gamekit3D
 
         public void Spotted()
         {
-            Debug.Log("Spotted by Chomper");
+            chomperAudio.SpottedPlay(attackSource);
+            //Debug.Log("Spotted by Chomper");
         }
 
         protected void OnDisable()
@@ -213,8 +214,6 @@ namespace Gamekit3D
             meleeWeapon.BeginAttack(false);
             
             chomperAudio.MeleeAttackPlay(attackSource);
-            
-            //Debug.Log("Chomper bite");
         }
 
         public void AttackEnd()
@@ -231,6 +230,8 @@ namespace Gamekit3D
                     break;
                 case Message.MessageType.DAMAGED:
                     ApplyDamage((Damageable.DamageMessage)msg);
+                    //Plays audio when chomper hit
+                    chomperAudio.DamagePlay(hitSource);
                     break;
                 default:
                     break;
@@ -249,8 +250,10 @@ namespace Gamekit3D
             controller.animator.SetTrigger(hashHit);
             controller.animator.SetTrigger(hashThrown);
 
-            //We unparent the hit source, as it would destroy it with the gameobject when it get replaced by the ragdol otherwise
+            //We unparent the hit source, as it would destroy it with the gameObject when it gets replaced by the ragdoll otherwise
             //deathAudio.transform.SetParent(null, true);
+            //Plays audio when chomper dies
+            chomperAudio.DeathPlay(attackSource);
         }
 
         public void ApplyDamage(Damageable.DamageMessage msg)

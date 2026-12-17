@@ -33,13 +33,20 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  gruntEvent:
+  damageEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1671891663
+      Data2: 1264776734
+      Data3: -493141625
+      Data4: -1117960650
+    Path: event:/SFX/Enemies/Shared_Damage
+  deathEvent:
+    Guid:
+      Data1: -28895355
+      Data2: 1171233212
+      Data3: -510546510
+      Data4: 1680471650
+    Path: event:/SFX/Enemies/Shared_Death
   walkEvent:
     Guid:
       Data1: 0
@@ -54,6 +61,13 @@ MonoBehaviour:
       Data3: -1008989293
       Data4: -283386224
     Path: event:/SFX/Enemies/Shared_Running
+  spottedEvent:
+    Guid:
+      Data1: 896366377
+      Data2: 1230900064
+      Data3: 1827629223
+      Data4: 1209495562
+    Path: event:/SFX/Enemies/Shared_Spotted
   meleeAttack:
     Guid:
       Data1: 0
@@ -75,3 +89,17 @@ MonoBehaviour:
       Data3: 1545296554
       Data4: -1800424647
     Path: event:/SFX/Enemies/Spitter
+  rangedExplosion:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  lightningAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 

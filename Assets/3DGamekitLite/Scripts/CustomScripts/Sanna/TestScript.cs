@@ -9,7 +9,7 @@ public class TestScript : MonoBehaviour
     
     void Awake()
     {
-        if (zombie = true)
+        if (zombie == true)
             numberOfGames = 3;
     }
     

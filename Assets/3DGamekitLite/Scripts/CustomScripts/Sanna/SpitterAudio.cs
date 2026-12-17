@@ -7,8 +7,10 @@ public class SpitterAudio : MonoBehaviour
     public CharacterAudio spitterAudioData;
     
     private EventInstance runInstance;
-    private EventInstance gruntInstance;
+    private EventInstance spottedInstance;
     private EventInstance rangedAttackInstance;
+    private EventInstance damageInstance;
+    private EventInstance deathInstance;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -34,9 +36,9 @@ public class SpitterAudio : MonoBehaviour
         eventInstance.clearHandle();
     }
 
-    public void GruntPlay(GameObject gruntObj)
+    public void SpottedPlay(GameObject gruntObj)
     {
-        EventInstance eventInstance = RuntimeManager.CreateInstance(spitterAudioData.gruntEvent);
+        EventInstance eventInstance = RuntimeManager.CreateInstance(spitterAudioData.spottedEvent);
         
         RuntimeManager.AttachInstanceToGameObject(eventInstance, gruntObj);
         
@@ -51,6 +53,30 @@ public class SpitterAudio : MonoBehaviour
         EventInstance eventInstance = RuntimeManager.CreateInstance(spitterAudioData.rangedAttack);
 
         RuntimeManager.AttachInstanceToGameObject(eventInstance, attackObj);
+
+        eventInstance.start();
+
+        eventInstance.release();
+        eventInstance.clearHandle(); 
+    }
+    
+    public void DamagePlay(GameObject hitObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(spitterAudioData.damageEvent);
+
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, hitObj);
+
+        eventInstance.start();
+
+        eventInstance.release();
+        eventInstance.clearHandle(); 
+    }
+    
+    public void DeathPlay(GameObject deathObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(spitterAudioData.deathEvent);
+
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, deathObj);
 
         eventInstance.start();
 

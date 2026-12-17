@@ -33,6 +33,34 @@ MonoBehaviour:
       Data3: 795444883
       Data4: 1328136116
     Path: event:/SFX/Avatar/Land
+  damageEvent:
+    Guid:
+      Data1: 1315037392
+      Data2: 1330562469
+      Data3: 1870370961
+      Data4: -1823722231
+    Path: event:/SFX/Avatar/VO/Damage
+  deathEvent:
+    Guid:
+      Data1: 1417901824
+      Data2: 1168425152
+      Data3: -445767252
+      Data4: -1935315473
+    Path: event:/SFX/Avatar/VO/Death
+  walkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  runEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   meleeAttack:
     Guid:
       Data1: -2049975350
@@ -40,3 +68,31 @@ MonoBehaviour:
       Data3: -989230159
       Data4: 1190299522
     Path: event:/SFX/Avatar/Melee_Attack
+  meleeGrowl:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedExplosion:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  lightningAttack:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
