@@ -66,8 +66,8 @@ namespace Gamekit3D
         /// <param name="frontFoot">Has a value of 1 when it's a front foot stepping and 0 when it's a back foot.</param>
         void PlayStep(int frontFoot)
         {
+            //Play Chomper Run audio
             chomperAudio.RunPlay(frontStepSource);
-            //Debug.Log("Play run sound");
         }
 
         /// <summary>
@@ -81,14 +81,14 @@ namespace Gamekit3D
         //Used in animation event
         public void Growl()
         {
+            //Play Chomper Melee Growl audio
             chomperAudio.MeleeGrowlPlay(attackSource);
-            //Debug.Log("Growl?");
         }
 
         public void Spotted()
         {
+            //Play Chomper Spotted audio
             chomperAudio.SpottedPlay(attackSource);
-            //Debug.Log("Spotted by Chomper");
         }
 
         protected void OnDisable()
@@ -213,6 +213,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(false);
             
+            //Play Chomper Melee Attack audio
             chomperAudio.MeleeAttackPlay(attackSource);
         }
 
@@ -230,7 +231,7 @@ namespace Gamekit3D
                     break;
                 case Message.MessageType.DAMAGED:
                     ApplyDamage((Damageable.DamageMessage)msg);
-                    //Plays audio when chomper hit
+                    //Play Chomper Damage audio
                     chomperAudio.DamagePlay(hitSource);
                     break;
                 default:
@@ -252,7 +253,8 @@ namespace Gamekit3D
 
             //We unparent the hit source, as it would destroy it with the gameObject when it gets replaced by the ragdoll otherwise
             //deathAudio.transform.SetParent(null, true);
-            //Plays audio when chomper dies
+            
+            //Play Chomper Death audio
             chomperAudio.DeathPlay(attackSource);
         }
 

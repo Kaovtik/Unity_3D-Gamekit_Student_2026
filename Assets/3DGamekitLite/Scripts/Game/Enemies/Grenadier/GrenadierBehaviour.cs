@@ -121,10 +121,10 @@ namespace Gamekit3D
         //Method is used in animation event
         public void StartAttack()
         {
-            gunnerAudio.MeleeAttackPlay(punchSource);
             fistWeapon.BeginAttack(true);
             
-            //Debug.Log("Gunner punch?");
+            //Play Gunner Melee Attack audio
+            gunnerAudio.MeleeAttackPlay(punchSource);
         }
         
         //Method is used in animation event
@@ -137,13 +137,17 @@ namespace Gamekit3D
         {
             m_EnemyController.animator.SetTrigger(hashHitParam);
             m_CoreMaterial.SetColor("_Color2", Color.red);
+            
+            //Play Gunner Damage audio
+            gunnerAudio.DamagePlay(damageSource);
         }
 
         public void Die()
         {
             m_EnemyController.animator.SetTrigger(hashDeathParam);
             
-            Debug.Log("Gunner death?");
+            //Play Gunner Death audio
+            gunnerAudio.DeathPlay(deathSource);
         }
 
         public void ActivateShield()
@@ -152,10 +156,8 @@ namespace Gamekit3D
             m_ShieldActivationTime = 3.0f;
             m_Damageable.SetColliderState(false);
             
-            //Play lightning attack audio
+            //Play Gunner Lightning Attack audio
             gunnerAudio.LightningAttackPlay(throwSource);
-            
-            //Debug.Log("Gunner shield?");
         }
 
         public void DeactivateShield()
@@ -177,9 +179,8 @@ namespace Gamekit3D
         //Used in animation event
         public void PlayStep()
         {
+            //Play Gunner Walk audio
             gunnerAudio.WalkPlay(footstepSource);
-            
-            //Debug.Log("Gunner step");
         }
 
         public void Shoot()
@@ -192,10 +193,8 @@ namespace Gamekit3D
 
             grenadeLauncher.Attack(target);
             
-            //Play ranged attack audio
+            //Play Gunner Ranged Attack audio
             gunnerAudio.RangedAttackPlay(throwSource);
-            
-            //Debug.Log("Gunner grenade shot");
         }
 
         public OrientationState OrientTowardTarget()

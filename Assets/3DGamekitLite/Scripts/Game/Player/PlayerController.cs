@@ -422,8 +422,8 @@ namespace Gamekit3D
                 RaycastHit hit;
                 if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))
                 {
+                    //Play Ellen Land audio
                     ellenAudio.LandAudioPlay(hit.collider.tag, footstepSource);
-                    //Debug.Log("Land play on: " + hit.collider.tag);
                 }
                 else
                 {
@@ -433,7 +433,7 @@ namespace Gamekit3D
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
             {
-                //Play jump sound
+                //Play Ellen Jump audio
                 ellenAudio.JumpAudioPlay(footstepSource);
             }
 
@@ -539,6 +539,8 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
+            
+            //Play Ellen Melee Attack audio
             ellenAudio.MeleeAudioPlay(throwing, meleeWeapon.attackAudio);
         }
 
@@ -555,8 +557,8 @@ namespace Gamekit3D
             RaycastHit hit;
             if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, 1f))
             {
+                //Play Ellen Footstep audio
                 ellenAudio.FootstepAudioPlay(hit.collider.tag, footstepSource);
-                //Debug.Log("Footstep play on: " + hit.collider.tag);
             }
             else
             {
@@ -592,6 +594,9 @@ namespace Gamekit3D
                 yield return null;
             }
 
+            //Play Ellen Respawn audio
+            ellenAudio.RespawnAudioPlay(voiceSource);
+            
             // Enable spawning.
             EllenSpawn spawn = GetComponentInChildren<EllenSpawn>();
             spawn.enabled = true;
@@ -668,9 +673,8 @@ namespace Gamekit3D
             // Shake the camera.
             CameraShake.Shake(CameraShake.k_PlayerHitShakeAmount, CameraShake.k_PlayerHitShakeTime);
 
-            // Play an audio clip of being hurt.
+            //Play Ellen Damage audio
             ellenAudio.DamageAudioPlay(voiceSource);
-            //Debug.Log("Ellen hurt");
         }
 
         // Called by OnReceiveMessage and by DeathVolumes in the scene.
@@ -682,9 +686,8 @@ namespace Gamekit3D
             m_Respawning = true;
             m_Damageable.isInvulnerable = true;
 
-            //Play an audio clip of dying
+            //Play Ellen Death audio
             ellenAudio.DeathAudioPlay(voiceSource);
-            //Debug.Log("Ellen died");
         }
     }
 }

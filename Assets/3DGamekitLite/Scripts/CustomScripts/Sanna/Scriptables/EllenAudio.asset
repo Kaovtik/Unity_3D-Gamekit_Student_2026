@@ -47,6 +47,13 @@ MonoBehaviour:
       Data3: -445767252
       Data4: -1935315473
     Path: event:/SFX/Avatar/VO/Death
+  respawnEvent:
+    Guid:
+      Data1: -1366026642
+      Data2: 1237476451
+      Data3: -1922329441
+      Data4: -760838989
+    Path: event:/SFX/Avatar/Respawn
   walkEvent:
     Guid:
       Data1: 0
@@ -55,6 +62,13 @@ MonoBehaviour:
       Data4: 0
     Path: 
   runEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  spottedEvent:
     Guid:
       Data1: 0
       Data2: 0

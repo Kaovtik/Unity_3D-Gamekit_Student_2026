@@ -10,8 +10,9 @@ public class EllenAudio : MonoBehaviour
     private EventInstance meleeInstance;
     private EventInstance jumpInstance;
     private EventInstance landInstance;
-    private EventInstance damageEvent;
-    private EventInstance deathEvent;
+    private EventInstance damageInstance;
+    private EventInstance deathInstance;
+    private EventInstance respawnInstance;
     
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -104,6 +105,18 @@ public class EllenAudio : MonoBehaviour
         EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.deathEvent);
         
         RuntimeManager.AttachInstanceToGameObject(eventInstance, deathObj);
+        
+        eventInstance.start();
+        
+        eventInstance.release();
+        eventInstance.clearHandle();
+    }
+
+    public void RespawnAudioPlay(GameObject respawnObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.respawnEvent);
+        
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, respawnObj);
         
         eventInstance.start();
         

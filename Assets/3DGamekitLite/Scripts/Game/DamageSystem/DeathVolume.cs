@@ -27,16 +27,14 @@ namespace Gamekit3D
                 //Run debug log
                 if (gameObject.CompareTag("Water"))
                 {
+                    //Play Water Splash audio
                     RuntimeManager.PlayOneShot(WaterSplashEvent, other.transform.position);
-                    //Debug.Log("Water splash?");
                 }
                 else if (gameObject.CompareTag("Acid"))
                 {
+                    //Play Acid Splash audio
                     RuntimeManager.PlayOneShot(AcidSplashEvent, other.transform.position);
-                    //Debug.Log("Acid splash?");
                 }
-                
-                //Debug.Log("Acid splash?");
             }
             
             //Checks if the GameObject is an enemy and kills it!

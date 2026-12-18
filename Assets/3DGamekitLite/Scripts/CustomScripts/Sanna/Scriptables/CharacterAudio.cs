@@ -11,6 +11,7 @@ public class CharacterAudio : ScriptableObject
     public EventReference landEvent;
     public EventReference damageEvent;
     public EventReference deathEvent;
+    public EventReference respawnEvent;
     
     [Header("Enemies foley sounds")]
     public EventReference walkEvent;

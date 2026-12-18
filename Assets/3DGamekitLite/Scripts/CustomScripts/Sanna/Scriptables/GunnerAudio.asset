@@ -33,7 +33,21 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  gruntEvent:
+  damageEvent:
+    Guid:
+      Data1: 15323486
+      Data2: 1293649714
+      Data3: 1103274889
+      Data4: -799795459
+    Path: event:/SFX/Enemies/Gunner/Take_Damage
+  deathEvent:
+    Guid:
+      Data1: 317162698
+      Data2: 1107808214
+      Data3: 74607037
+      Data4: 6436096
+    Path: event:/SFX/Enemies/Gunner/Death
+  respawnEvent:
     Guid:
       Data1: 0
       Data2: 0
@@ -48,6 +62,13 @@ MonoBehaviour:
       Data4: 134010892
     Path: event:/SFX/Enemies/Gunner/Walk
   runEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  spottedEvent:
     Guid:
       Data1: 0
       Data2: 0

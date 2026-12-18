@@ -46,8 +46,8 @@ namespace Gamekit3D.GameCommands
             activate = true;
             if (OnStartCommand != null) OnStartCommand.Send();
             
+            //Play Door Open audio
             eventInstance = interactableAudio.DoorOpen(eventInstance, gameObject);
-            //Debug.Log("Door open?");
         }
 
         public void FixedUpdate()
@@ -95,8 +95,8 @@ namespace Gamekit3D.GameCommands
                 if (OnStopCommand != null) OnStopCommand.Send();
                 direction *= -1;
                 
+                //Play Door Close audio
                 interactableAudio.DoorClose(eventInstance);
-                //Debug.Log("Door close?");
             }
         }
     }

@@ -42,8 +42,8 @@ MonoBehaviour:
     Path: event:/SFX/Object/Door_Open
   pressurePlateEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 2051148748
+      Data2: 1136209115
+      Data3: 919495858
+      Data4: -976064894
+    Path: event:/SFX/Object/Pressure_Pad

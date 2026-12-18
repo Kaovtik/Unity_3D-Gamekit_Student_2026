@@ -1,6 +1,8 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 namespace Gamekit3D
 {
@@ -10,6 +12,7 @@ namespace Gamekit3D
         public string inventoryKey = "";
         public LayerMask layers;
         public bool disableOnEnter = false;
+        public StudioEventEmitter keyAudio;
 
         [HideInInspector]
         new public Collider collider;
