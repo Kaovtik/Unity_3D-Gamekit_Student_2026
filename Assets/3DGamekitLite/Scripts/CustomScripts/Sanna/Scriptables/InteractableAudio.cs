@@ -43,6 +43,6 @@ public class InteractableAudio : ScriptableObject
 
     public void PressurePlatePlay(Transform objectTransform)
     {
-        RuntimeManager.PlayOneShot(pressurePlateEvent,  objectTransform.position);
+        RuntimeManager.PlayOneShot(pressurePlateEvent, objectTransform.position);
     }
 }

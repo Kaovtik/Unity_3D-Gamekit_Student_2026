@@ -44,7 +44,7 @@ public class AmbianceTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            foreach (AudioSettings i in triggerEnterSettings)
+            foreach (AudioSettings i in triggerExitSettings)
             {
                 switch (i.action)
                 {
