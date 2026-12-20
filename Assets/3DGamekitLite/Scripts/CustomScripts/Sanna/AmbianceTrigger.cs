@@ -1,39 +1,61 @@
+using System;
 using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
 
 public class AmbianceTrigger : MonoBehaviour
 {
-    [SerializeField]private AmbianceType enterAmbiance;
-    [SerializeField]private AmbianceType exitAmbiance;
 
-    private AmbianceManager ambManager;
+    public enum Action
+    {
+        Play,
+        Stop
+    }
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [System.Serializable]
+    public struct AudioSettings
     {
-        ambManager = AmbianceManager.Instance;
+        public AmbianceType ambianceType;
+        public Action action;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public AudioSettings[] triggerEnterSettings, triggerExitSettings;
 
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            ambManager.PlayAmbiance(enterAmbiance);
+            foreach (AudioSettings i in triggerEnterSettings)
+            {
+                switch (i.action)
+                {
+                    case Action.Play:
+                        AmbianceManager.Instance.PlayAmbiance(i.ambianceType);
+                        break;
+                    case Action.Stop:
+                        AmbianceManager.Instance.StopAmbiance(i.ambianceType);
+                        break;
+                }
+            }
         }
     }
-
+    
     private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            ambManager.StopAmbiance();
+            foreach (AudioSettings i in triggerEnterSettings)
+            {
+                switch (i.action)
+                {
+                    case Action.Play:
+                        AmbianceManager.Instance.PlayAmbiance(i.ambianceType);
+                        break;
+                    case Action.Stop:
+                        AmbianceManager.Instance.StopAmbiance(i.ambianceType);
+                        break;
+                }
+            }
         }
     }
 }
