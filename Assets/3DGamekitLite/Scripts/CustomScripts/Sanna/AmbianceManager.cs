@@ -70,20 +70,15 @@ public class AmbianceManager : MonoBehaviour
     public void PlayAmbiance(AmbianceType ambType)
     {
         GetEmitter(ambType);
-        if (!currentEmitter.IsActive)
+        if (!currentEmitter.IsPlaying())
             currentEmitter.Play();
-        else 
-            currentEmitter.Stop();
         Debug.Log("Start: " + ambType);
     }
 
     public void StopAmbiance(AmbianceType ambType)
     {
         GetEmitter(ambType);
-        if (currentEmitter.IsActive)
-            currentEmitter.Stop();
-        else
-            currentEmitter.Play();
+        currentEmitter.Stop();
         Debug.Log("Stop: " + ambType);
     }
 }
