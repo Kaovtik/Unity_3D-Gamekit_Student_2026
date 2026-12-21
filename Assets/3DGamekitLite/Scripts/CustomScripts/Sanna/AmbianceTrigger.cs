@@ -9,7 +9,8 @@ public class AmbianceTrigger : MonoBehaviour
     public enum Action
     {
         Play,
-        Stop
+        Stop,
+        SetParameter
     }
     
     [System.Serializable]
@@ -17,6 +18,8 @@ public class AmbianceTrigger : MonoBehaviour
     {
         public AmbianceType ambianceType;
         public Action action;
+        public string parameter;
+        public float targetValue;
     }
 
     public AudioSettings[] triggerEnterSettings, triggerExitSettings;
@@ -34,6 +37,9 @@ public class AmbianceTrigger : MonoBehaviour
                         break;
                     case Action.Stop:
                         AmbianceManager.Instance.StopAmbiance(i.ambianceType);
+                        break;
+                    case Action.SetParameter:
+                        AmbianceManager.Instance.SetParameter(i.ambianceType, i.parameter, i.targetValue);
                         break;
                 }
             }
@@ -53,6 +59,9 @@ public class AmbianceTrigger : MonoBehaviour
                         break;
                     case Action.Stop:
                         AmbianceManager.Instance.StopAmbiance(i.ambianceType);
+                        break;
+                    case Action.SetParameter:
+                        AmbianceManager.Instance.SetParameter(i.ambianceType, i.parameter, i.targetValue);
                         break;
                 }
             }
