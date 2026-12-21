@@ -135,11 +135,11 @@ namespace Gamekit3D
 
         public void Hit()
         {
-            m_EnemyController.animator.SetTrigger(hashHitParam);
-            m_CoreMaterial.SetColor("_Color2", Color.red);
-            
             //Play Gunner Damage audio
             gunnerAudio.DamagePlay(damageSource);
+            
+            m_EnemyController.animator.SetTrigger(hashHitParam);
+            m_CoreMaterial.SetColor("_Color2", Color.red);
         }
 
         public void Die()

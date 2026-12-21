@@ -49146,7 +49146,7 @@ AnimationClip:
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 1.2966578
+  - time: 1.2166667
     functionName: StartAttack
     data: 
     objectReferenceParameter: {fileID: 0}

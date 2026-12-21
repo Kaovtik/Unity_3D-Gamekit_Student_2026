@@ -72,20 +72,20 @@ public class AmbianceManager : MonoBehaviour
         GetEmitter(ambType);
         if (!currentEmitter.IsPlaying())
             currentEmitter.Play();
-        Debug.Log("Start: " + ambType);
+        //Debug.Log("Start: " + ambType);
     }
 
     public void StopAmbiance(AmbianceType ambType)
     {
         GetEmitter(ambType);
         currentEmitter.Stop();
-        Debug.Log("Stop: " + ambType);
+        //Debug.Log("Stop: " + ambType);
     }
 
     public void SetParameter(AmbianceType ambType, string parameter, float value)
     {
         GetEmitter(ambType);
         currentEmitter.SetParameter(parameter, value);
-        Debug.Log("Parameter" + parameter + "set to" + value);
+        //Debug.Log("Parameter" + parameter + "set to" + value);
     }
 }
